@@ -1,0 +1,1 @@
+from module_in_pkg1 import function_in_module_in_pkg1

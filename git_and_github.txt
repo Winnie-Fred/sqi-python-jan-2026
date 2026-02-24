@@ -1,0 +1,4 @@
+1. Remote to local ✅
+2. Local to Remote ✅
+a. Pull before commit ✅
+b. Commit before pulling
